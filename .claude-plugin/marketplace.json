@@ -1,0 +1,15 @@
+{
+  "name": "brainstorm",
+  "description": "Official Brainstorm plugins for Claude: interactive context maps from ideas, notes, and conversations.",
+  "owner": {
+    "name": "BrainStorm Technologies LTD",
+    "email": "support@brainstorm-map.com"
+  },
+  "plugins": [
+    {
+      "name": "brainstorm-context-map",
+      "source": "./",
+      "description": "Turn ideas, notes, and conversations into interactive context maps."
+    }
+  ]
+}

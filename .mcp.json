@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brainstorm": {
+      "type": "http",
+      "url": "https://api.brainstorm-map.com/functions/v1/mcp"
+    }
+  }
+}
