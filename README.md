@@ -57,3 +57,5 @@ and [terms](https://brainstorm-map.com/plugin/terms).
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+The Brainstorm name, logo, and icon are trademarks of BrainStorm Technologies LTD and are not licensed under MIT. The license covers only the files in this repository, not the Brainstorm service it connects to.
