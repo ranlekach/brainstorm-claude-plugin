@@ -1,7 +1,7 @@
 {
   "name": "brainstorm-context-map",
   "displayName": "Brainstorm Context Map",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turn ideas, notes, and conversations into interactive context maps. Explore and expand topics with Claude, then continue in Brainstorm.",
   "author": {
     "name": "BrainStorm Technologies LTD",
@@ -15,6 +15,5 @@
   "documentationUrl": "https://app.brainstorm-map.com/support",
   "supportUrl": "https://app.brainstorm-map.com/support",
   "privacyPolicyUrl": "https://brainstorm-map.com/plugin/privacy",
-  "termsOfServiceUrl": "https://brainstorm-map.com/plugin/terms",
-  "icon": "./.claude-plugin/icon.png"
+  "termsOfServiceUrl": "https://brainstorm-map.com/plugin/terms"
 }
