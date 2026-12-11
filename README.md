@@ -23,17 +23,6 @@ ideas, edit, save, and share.
 | `render_context_map` | Shows a map as an interactive widget (read-only). |
 | `expand_node` | Adds child topics to an existing map when you explicitly ask. |
 
-## Install
-
-**Claude (web, desktop) and Cowork:** Customize → Plugins, then find *Brainstorm Context Map*.
-
-**Claude Code:**
-
-```bash
-claude plugin marketplace add ranlekach/brainstorm-claude-plugin
-claude plugin install brainstorm-context-map@brainstorm
-```
-
 ## Try it
 
 - "Brainstorm map this conversation."
