@@ -10,7 +10,7 @@ ideas, edit, save, and share.
 
 | Component | What it does |
 | --- | --- |
-| Brainstorm connector (`.mcp.json`) | Remote MCP server at `https://api.brainstorm-map.com/functions/v1/mcp` with an interactive map UI. No sign-in needed. |
+| Brainstorm connector | Remote MCP server at `https://api.brainstorm-map.com/functions/v1/mcp` with an interactive map UI. No sign-in needed. |
 | `context-map` skill | Teaches Claude when to use each tool, how to build a clear outline, and the privacy rules for mapping a chat. |
 | `map-this` skill | One-step "map this conversation" (`/brainstorm-context-map:map-this [topic]` in Claude Code and Cowork). |
 

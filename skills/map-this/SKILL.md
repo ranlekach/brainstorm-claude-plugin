@@ -8,7 +8,7 @@ argument-hint: "[optional topic or focus]"
 
 Create an interactive Brainstorm context map of the current conversation.
 
-1. Decide on the scope. If the user gave a topic or focus (`$ARGUMENTS`), map only that.
+1. Decide on the scope. If the user gave a topic or focus with the request, map only that.
    Otherwise map the main subject of the conversation so far.
 2. Synthesize a concise outline: a specific title, 3–7 main branches, short topic labels,
    and a one-sentence note for every topic. Follow the outline and privacy rules in the
